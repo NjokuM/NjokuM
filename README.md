@@ -1,7 +1,6 @@
 # Hi, I'm Michael 👋
 
-**Full-stack software engineer** based in Dublin, Ireland. I build things at the intersection of data, sports, and software — from ML-powered analytics tools to multiplayer games. Currently looking for roles as a Junior Software Engineer in London, UK.
-
+**Full-stack software engineer** based in Dublin, Ireland. I build things at the intersection of data, sports, and software — from ML-powered analytics tools to multiplayer games.
 ---
 
 ## 🛠️ Tech Stack
